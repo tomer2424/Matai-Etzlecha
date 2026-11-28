@@ -4,7 +4,7 @@ using UnityEngine;
 // EnemySpawner only does the spawning itself (pool + position).
 public class WaveDirector : MonoBehaviour
 {
-    [SerializeField] private float insistenceIncreasePerMinute = 0.1f;
+    [SerializeField] private float healthIncreasePerMinute = 0.1f;
 
     [SerializeField] private GameTimer gameTimer; // the single source of game time
 
@@ -41,9 +41,9 @@ public class WaveDirector : MonoBehaviour
     }
 
 
-    public float GetInsistenceMultiplier()
+    public float GetHealthMultiplier()
     {
         float minute = Mathf.FloorToInt(gameTimer.GetTimePassed() / 60);
-        return (1 + insistenceIncreasePerMinute * minute);
+        return (1 + healthIncreasePerMinute * minute);
     }
 }

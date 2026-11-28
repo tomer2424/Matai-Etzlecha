@@ -1,18 +1,18 @@
 using UnityEngine;
 using UnityEngine.Pool;
 
-public class EnemyInsistence : MonoBehaviour
+public class EnemyHealth : MonoBehaviour
 {
     [SerializeField] private EnemyData enemyData;
 
-    private float insistence;
-    private float maxInsistence;
+    private float health;
+    private float maxHealth;
 
     private bool isDead = false;
 
     private ObjectPool<EnemyMovement> pool;
     private EnemyMovement enemyMovement;
-    private NotesSpawner noteSpawner;
+    private CoinSpawner coinSpawner;
     private HitFlash hitFlash;
 
     private string[] hitLines;
@@ -26,7 +26,7 @@ public class EnemyInsistence : MonoBehaviour
     {
         hitFlash = GetComponent<HitFlash>();
         enemyMovement = GetComponent<EnemyMovement>();
-        maxInsistence = enemyData.maxInsistence;
+        maxHealth = enemyData.maxHealth;
         hitLines = enemyData.hitLines;
         giveUpLines = enemyData.giveUpLines;
         hitLineChance = enemyData.hitLineChance;
@@ -43,23 +43,23 @@ public class EnemyInsistence : MonoBehaviour
         this.floatingTextManager = floatingTextManager;
     }
 
-    public void SetNoteSpawner(NotesSpawner noteSpawner)
+    public void SetCoinSpawner(CoinSpawner coinSpawner)
     {
-        this.noteSpawner = noteSpawner;
+        this.coinSpawner = coinSpawner;
     }
 
-    public void ApplyInsistenceMultiplier(float multiplier)
+    public void ApplyHealthMultiplier(float multiplier)
     {
-        insistence = maxInsistence * multiplier;
+        health = maxHealth * multiplier;
     }
 
-    // called from an outside bullet gameobject to reduce the insistence
-    public void ReduceInsistence(float insistenceToRemove)
+    // called by the weapons when they hit this enemy
+    public void TakeDamage(float damage)
     {
         if (!isDead)
         {
-            insistence -= insistenceToRemove;
-            if (insistence <= 0)
+            health -= damage;
+            if (health <= 0)
             {
                 GiveUp();
             }
@@ -77,7 +77,7 @@ public class EnemyInsistence : MonoBehaviour
     private void GiveUp()
     {
         floatingTextManager.ShowRandomText(giveUpLines, transform.position);
-        noteSpawner.SpawnNote(transform.position, xpDropped);
+        coinSpawner.SpawnCoin(transform.position, xpDropped);
         isDead = true;
         pool.Release(enemyMovement);
     }
@@ -85,6 +85,6 @@ public class EnemyInsistence : MonoBehaviour
     private void OnEnable()
     {
         isDead = false;
-        insistence = maxInsistence;
+        health = maxHealth;
     }
 }

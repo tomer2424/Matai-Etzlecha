@@ -53,10 +53,10 @@ public class BulletBehaviour : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collider)
     {
-        if (!hasHit && collider.TryGetComponent(out EnemyInsistence enemyInsistence))
+        if (!hasHit && collider.TryGetComponent(out EnemyHealth enemyHealth))
         {
             hasHit = true;
-            enemyInsistence.ReduceInsistence(bulletDamage);
+            enemyHealth.TakeDamage(bulletDamage);
             pool.Release(this);
         }
     }

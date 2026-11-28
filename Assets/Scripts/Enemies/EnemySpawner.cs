@@ -7,7 +7,7 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] private EnemyMovement enemyPrefab;
     [SerializeField] private Camera mainCam;
     [SerializeField] private Transform enemiesFolder;
-    [SerializeField] private NotesSpawner notesSpawner;
+    [SerializeField] private CoinSpawner coinSpawner;
     [SerializeField] private FloatingTextManager floatingTextManager;
     [SerializeField] private WaveDirector waveDirector;
 
@@ -26,10 +26,10 @@ public class EnemySpawner : MonoBehaviour
     private EnemyMovement CreateNewEnemy()
     {
         EnemyMovement newEnemy = Instantiate(enemyPrefab, enemiesFolder);
-        EnemyInsistence enemyInsistence = newEnemy.GetComponent<EnemyInsistence>();
-        enemyInsistence.SetPool(enemyPool);
-        enemyInsistence.SetNoteSpawner(notesSpawner);
-        enemyInsistence.SetFloatingTextManager(floatingTextManager);
+        EnemyHealth enemyHealth = newEnemy.GetComponent<EnemyHealth>();
+        enemyHealth.SetPool(enemyPool);
+        enemyHealth.SetCoinSpawner(coinSpawner);
+        enemyHealth.SetFloatingTextManager(floatingTextManager);
         return newEnemy;
     }
     private void OnEnemyTaken(EnemyMovement enemy)
@@ -84,9 +84,9 @@ public class EnemySpawner : MonoBehaviour
         Vector3 spawnLocation = GetSpawnLocation();
         EnemyMovement enemy = enemyPool.Get();
 
-        float insistenceMultiplier = waveDirector.GetInsistenceMultiplier();
-        EnemyInsistence enemyInsistence = enemy.GetComponent<EnemyInsistence>();
-        enemyInsistence.ApplyInsistenceMultiplier(insistenceMultiplier);
+        float healthMultiplier = waveDirector.GetHealthMultiplier();
+        EnemyHealth enemyHealth = enemy.GetComponent<EnemyHealth>();
+        enemyHealth.ApplyHealthMultiplier(healthMultiplier);
 
         enemy.SetEnemyPosition(spawnLocation);
     }

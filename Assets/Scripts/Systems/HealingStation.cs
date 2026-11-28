@@ -5,7 +5,7 @@ public class HealingStation : MonoBehaviour
     [SerializeField] private SpriteRenderer healingStationSr;
     [SerializeField] private Sprite[] healingStationSprites;
 
-    private PlayerPatience playerPatience;
+    private PlayerHealth playerHealth;
     [SerializeField] private float healPerSecond = 5f;
     [SerializeField] private float maxFood = 90f;
     private float currentFood;
@@ -17,9 +17,9 @@ public class HealingStation : MonoBehaviour
 
     private void CheckHeal()
     {
-        if (playerPatience != null && currentFood > 0 && !playerPatience.IsMaxHealth())
+        if (playerHealth != null && currentFood > 0 && !playerHealth.IsMaxHealth())
         {
-            playerPatience.Heal(healPerSecond * Time.deltaTime);
+            playerHealth.Heal(healPerSecond * Time.deltaTime);
             currentFood -= healPerSecond * Time.deltaTime;
             CheckFull();
         }
@@ -43,16 +43,17 @@ public class HealingStation : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.TryGetComponent(out PlayerPatience playerPatience))
+        if (collision.TryGetComponent(out PlayerHealth playerHealth))
         {
-            this.playerPatience = playerPatience;
+            this.playerHealth = playerHealth;
         }
     }
+
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.TryGetComponent(out PlayerPatience playerPatience))
+        if (collision.TryGetComponent(out PlayerHealth playerHealth))
         {
-            this.playerPatience = null;
+            this.playerHealth = null;
         }
     }
 

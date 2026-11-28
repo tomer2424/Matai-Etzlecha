@@ -1,14 +1,14 @@
 using UnityEngine;
 using UnityEngine.Pool;
 
-public class NoteBehaviour : MonoBehaviour
+public class CoinBehaviour : MonoBehaviour
 { 
-    private ObjectPool<NoteBehaviour> pool;
+    private ObjectPool<CoinBehaviour> pool;
 
     private bool wasCollected;
     private int xp;
 
-    public void SetPool(ObjectPool<NoteBehaviour> pool)
+    public void SetPool(ObjectPool<CoinBehaviour> pool)
     {
         this.pool = pool;
     }

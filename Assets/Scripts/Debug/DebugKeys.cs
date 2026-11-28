@@ -5,7 +5,7 @@ public class DebugKeys : MonoBehaviour
 {
     [SerializeField] private GameTimer gameTimer;
     [SerializeField] private LevelSystem levelSystem;
-    [SerializeField] private PlayerPatience playerPatience;
+    [SerializeField] private PlayerHealth playerHealth;
      
     // update only runs in the unity editor, not the exe file.
 #if UNITY_EDITOR
@@ -21,7 +21,7 @@ public class DebugKeys : MonoBehaviour
         }
         if (Keyboard.current.f3Key.wasPressedThisFrame)
         {
-            playerPatience.DebugToggleInvincible();
+            playerHealth.DebugToggleInvincible();
         }
     }
 #endif

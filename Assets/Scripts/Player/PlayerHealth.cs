@@ -1,11 +1,11 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-public class PlayerPatience : MonoBehaviour
+public class PlayerHealth : MonoBehaviour
 {
-    private float patience;
-    [SerializeField] private float maxPatience = 100f;
-    [SerializeField] private float maxPatienceIncreasePerLevel = 15f;
+    private float health;
+    [SerializeField] private float maxHealth = 100f;
+    [SerializeField] private float maxHealthIncreasePerLevel = 15f;
     [SerializeField] private float immunityTime = 0.5f;
     private float immunityLeftTimer;
     private bool isDead;
@@ -14,7 +14,7 @@ public class PlayerPatience : MonoBehaviour
     private PlayerStats playerStats;
     private HitFlash hitFlash;
 
-    public UnityEvent<float> onPatienceChanged;
+    public UnityEvent<float> onHealthChanged;
     public UnityEvent onDeath;
 
     private void Awake()
@@ -32,7 +32,7 @@ public class PlayerPatience : MonoBehaviour
     {
         if (collision.gameObject.TryGetComponent(out EnemyDamage enemyDamage))
         {
-            ReducePatience(enemyDamage.Damage);
+            TakeDamage(enemyDamage.Damage);
         }
     }
 
@@ -53,16 +53,16 @@ public class PlayerPatience : MonoBehaviour
         immunityLeftTimer = immunityTime;
     }
 
-    public void ReducePatience(float patienceToRemove)
+    public void TakeDamage(float damage)
     {
         if (!debugIsInvincible && !isDead && immunityLeftTimer <= 0)
         {
             StartImmunity();
-            patience -= patienceToRemove * playerStats.GetDamageTakenMultiplier();
+            health -= damage * playerStats.GetDamageTakenMultiplier();
             hitFlash.Flash();
-            onPatienceChanged.Invoke(patience / maxPatience);
-            Debug.Log("Patience left: " + patience);
-            if (patience <= 0)
+            onHealthChanged.Invoke(health / maxHealth);
+            Debug.Log("Health left: " + health);
+            if (health <= 0)
             {
                 Die();
             }
@@ -75,28 +75,28 @@ public class PlayerPatience : MonoBehaviour
         onDeath.Invoke();
     }
 
-    public void IncreaseMaxPatience()
+    public void IncreaseMaxHealth()
     {
-        maxPatience += maxPatienceIncreasePerLevel;
-        patience += maxPatienceIncreasePerLevel;
-        onPatienceChanged.Invoke(patience / maxPatience);
+        maxHealth += maxHealthIncreasePerLevel;
+        health += maxHealthIncreasePerLevel;
+        onHealthChanged.Invoke(health / maxHealth);
     }
 
     public void Heal(float amountToHeal)
     {
-        patience += Mathf.Min(amountToHeal, maxPatience - patience);
-        onPatienceChanged.Invoke(patience / maxPatience);
+        health += Mathf.Min(amountToHeal, maxHealth - health);
+        onHealthChanged.Invoke(health / maxHealth);
     }
 
     public bool IsMaxHealth()
     {
-        return (patience >= maxPatience);
+        return (health >= maxHealth);
     }
 
     private void OnEnable()
     {
         isDead = false;
-        patience = maxPatience;
+        health = maxHealth;
         immunityLeftTimer = 0;
     }
 

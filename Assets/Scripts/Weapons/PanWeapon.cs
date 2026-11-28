@@ -42,10 +42,10 @@ public class PanWeapon : WeaponBase
 
             foreach (Collider2D enemy in enemies)
             {
-                if (enemy.TryGetComponent(out EnemyInsistence enemyInsistence))
+                if (enemy.TryGetComponent(out EnemyHealth enemyHealth))
                 {
                     hitDetected = true;
-                    enemyInsistence.ReduceInsistence(damage * playerStats.GetDamageMultiplier());
+                    enemyHealth.TakeDamage(damage * playerStats.GetDamageMultiplier());
                 }
             }
         }
