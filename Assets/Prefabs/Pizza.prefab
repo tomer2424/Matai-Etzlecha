@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 7256272260187141826}
   - component: {fileID: -8845976977013345810}
   - component: {fileID: -6323873083725105428}
+  - component: {fileID: 107152848435331535}
   - component: {fileID: 559327396434587583}
   m_Layer: 7
   m_Name: Pizza
@@ -200,6 +201,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDamage
   enemyData: {fileID: 11400000, guid: 1ff4af20512a93d469289682acbd1d89, type: 2}
+--- !u!114 &107152848435331535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1293711830554654682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3498240d66f8ee54d9795784b6daa3a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitFlash
+  flashColor: {r: 1, g: 0.45, b: 0.45, a: 1}
+  flashDuration: 0.1
 --- !u!95 &559327396434587583
 Animator:
   serializedVersion: 7

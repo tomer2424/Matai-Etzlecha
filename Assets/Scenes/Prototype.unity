@@ -474,6 +474,7 @@ GameObject:
   - component: {fileID: 263864204}
   - component: {fileID: 263864206}
   - component: {fileID: 263864208}
+  - component: {fileID: 263864209}
   - component: {fileID: 263864207}
   m_Layer: 6
   m_Name: Player
@@ -787,6 +788,20 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 256
   pullSpeed: 8
+--- !u!114 &263864209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263864196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3498240d66f8ee54d9795784b6daa3a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitFlash
+  flashColor: {r: 1, g: 0.45, b: 0.45, a: 1}
+  flashDuration: 0.2
 --- !u!61 &263895737
 BoxCollider2D:
   m_ObjectHideFlags: 0

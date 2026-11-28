@@ -12,6 +12,7 @@ public class PlayerPatience : MonoBehaviour
     private bool debugIsInvincible = false;
 
     private PlayerStats playerStats;
+    private HitFlash hitFlash;
 
     public UnityEvent<float> onPatienceChanged;
     public UnityEvent onDeath;
@@ -19,6 +20,7 @@ public class PlayerPatience : MonoBehaviour
     private void Awake()
     {
         playerStats = GetComponent<PlayerStats>();
+        hitFlash = GetComponent<HitFlash>();
     }
 
     private void Update()
@@ -57,6 +59,7 @@ public class PlayerPatience : MonoBehaviour
         {
             StartImmunity();
             patience -= patienceToRemove * playerStats.GetDamageTakenMultiplier();
+            hitFlash.Flash();
             onPatienceChanged.Invoke(patience / maxPatience);
             Debug.Log("Patience left: " + patience);
             if (patience <= 0)

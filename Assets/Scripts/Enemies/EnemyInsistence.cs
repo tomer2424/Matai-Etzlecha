@@ -13,6 +13,7 @@ public class EnemyInsistence : MonoBehaviour
     private ObjectPool<EnemyMovement> pool;
     private EnemyMovement enemyMovement;
     private NotesSpawner noteSpawner;
+    private HitFlash hitFlash;
 
     private string[] hitLines;
     private string[] giveUpLines;
@@ -23,6 +24,7 @@ public class EnemyInsistence : MonoBehaviour
 
     private void Awake()
     {
+        hitFlash = GetComponent<HitFlash>();
         enemyMovement = GetComponent<EnemyMovement>();
         maxInsistence = enemyData.maxInsistence;
         hitLines = enemyData.hitLines;
@@ -63,6 +65,7 @@ public class EnemyInsistence : MonoBehaviour
             }
             else
             {
+                hitFlash.Flash();
                 if (Random.value < hitLineChance)
                 {
                     floatingTextManager.ShowRandomText(hitLines, transform.position);
