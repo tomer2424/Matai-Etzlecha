@@ -4,7 +4,8 @@ using UnityEngine.Pool;
 public class EnemySpawner : MonoBehaviour
 {
     [Header("Components")]
-    [SerializeField] private EnemyMovement enemyPrefab;
+    [SerializeField] private EnemyMovement pizzaPrefab;
+    [SerializeField] private EnemyMovement burgerPrefab;
     [SerializeField] private Camera mainCam;
     [SerializeField] private Transform enemiesFolder;
     [SerializeField] private CoinSpawner coinSpawner;
@@ -16,18 +17,33 @@ public class EnemySpawner : MonoBehaviour
 
     private float spawnMargin = 0.5f; // makes the enemy spawn just outside of the camera view
 
-    private ObjectPool<EnemyMovement> enemyPool;
-    [SerializeField] private int maxEnemyAmount = 250;
+    private ObjectPool<EnemyMovement> pizzaPool;
+    private ObjectPool<EnemyMovement> burgerPool;
+    [SerializeField] private int maxEnemyAmount = 250; // pizzas and burgers together
 
     private void Awake()
     {
-        enemyPool = new ObjectPool<EnemyMovement>(CreateNewEnemy, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
+        pizzaPool = new ObjectPool<EnemyMovement>(CreateNewPizza, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
+        burgerPool = new ObjectPool<EnemyMovement>(CreateNewBurger, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
     }
-    private EnemyMovement CreateNewEnemy()
+
+    // Each pool needs its own create function, so it knows which prefab to make
+    private EnemyMovement CreateNewPizza()
     {
-        EnemyMovement newEnemy = Instantiate(enemyPrefab, enemiesFolder);
+        return CreateNewEnemy(pizzaPrefab, pizzaPool);
+    }
+
+    private EnemyMovement CreateNewBurger()
+    {
+        return CreateNewEnemy(burgerPrefab, burgerPool);
+    }
+
+    // Creates one enemy and gives it what it needs from the scene, once
+    private EnemyMovement CreateNewEnemy(EnemyMovement prefab, ObjectPool<EnemyMovement> pool)
+    {
+        EnemyMovement newEnemy = Instantiate(prefab, enemiesFolder);
         EnemyHealth enemyHealth = newEnemy.GetComponent<EnemyHealth>();
-        enemyHealth.SetPool(enemyPool);
+        enemyHealth.SetPool(pool); // it goes back to the pool it came from
         enemyHealth.SetCoinSpawner(coinSpawner);
         enemyHealth.SetFloatingTextManager(floatingTextManager);
         return newEnemy;
@@ -63,7 +79,7 @@ public class EnemySpawner : MonoBehaviour
         timerToNextSpawn -= Time.deltaTime;
         while (timerToNextSpawn <= 0)
         {
-            if (enemyPool.CountActive < maxEnemyAmount)
+            if (pizzaPool.CountActive + burgerPool.CountActive < maxEnemyAmount)
             {
                 SpawnEnemy();
             }
@@ -82,13 +98,24 @@ public class EnemySpawner : MonoBehaviour
     private void SpawnEnemy() 
     {
         Vector3 spawnLocation = GetSpawnLocation();
-        EnemyMovement enemy = enemyPool.Get();
+        ObjectPool<EnemyMovement> poolToUse = ChoosePool();
+        EnemyMovement enemy = poolToUse.Get();
 
         float healthMultiplier = waveDirector.GetHealthMultiplier();
         EnemyHealth enemyHealth = enemy.GetComponent<EnemyHealth>();
         enemyHealth.ApplyHealthMultiplier(healthMultiplier);
 
         enemy.SetEnemyPosition(spawnLocation);
+    }
+
+    // Rolls which enemy type to spawn, using the burger chance of the current wave row
+    private ObjectPool<EnemyMovement> ChoosePool()
+    {
+        if (Random.value < waveDirector.GetBurgerChance())
+        {
+            return burgerPool;
+        }
+        return pizzaPool;
     }
 
 

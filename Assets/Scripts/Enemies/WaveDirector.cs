@@ -1,7 +1,7 @@
 using UnityEngine;
 
 // Decides WHAT spawns and WHEN.
-// EnemySpawner only does the spawning itself (pool + position).
+// EnemySpawner only does the spawning itself (pools + position).
 public class WaveDirector : MonoBehaviour
 {
     [SerializeField] private float healthIncreasePerMinute = 0.1f;
@@ -11,9 +11,8 @@ public class WaveDirector : MonoBehaviour
     // Rows must be sorted by startTimeSeconds, and the first row should start at 0
     [SerializeField] private SpawnWave[] spawnWaveList;
 
-    // Returns the spawn interval of the current row:
-    // the last row whose start time has already passed
-    public float GetSpawnInterval()
+    // Returns the current row: the last row whose start time has already passed
+    private SpawnWave GetCurrentWave()
     {
         float currentTime = gameTimer.GetTimePassed();
         SpawnWave tempSpawnWave = null;
@@ -35,9 +34,28 @@ public class WaveDirector : MonoBehaviour
         if (tempSpawnWave == null)
         {
             Debug.LogWarning("WaveDirector: no spawn row found for time " + currentTime + ". Check that spawnWaveList is not empty and the first row starts at 0.");
+        }
+        return tempSpawnWave;
+    }
+
+    public float GetSpawnInterval()
+    {
+        SpawnWave currentWave = GetCurrentWave();
+        if (currentWave == null)
+        {
             return 1f;
         }
-        return tempSpawnWave.spawnInterval;
+        return currentWave.spawnInterval;
+    }
+
+    public float GetBurgerChance()
+    {
+        SpawnWave currentWave = GetCurrentWave();
+        if (currentWave == null)
+        {
+            return 0f;
+        }
+        return currentWave.burgerChance;
     }
 
 
