@@ -8540,7 +8540,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c34579aa44db97a4aaffb7506f2e4edb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
-  enemyPrefab: {fileID: 7256272260187141826, guid: a08bf1259e1967440895e5e42cacee09, type: 3}
+  pizzaPrefab: {fileID: 7256272260187141826, guid: a08bf1259e1967440895e5e42cacee09, type: 3}
+  burgerPrefab: {fileID: 7256272260187141826, guid: 43504df94d684b7ca18ed0e98d0a53ff, type: 3}
   mainCam: {fileID: 519420031}
   enemiesFolder: {fileID: 2061712451}
   coinSpawner: {fileID: 1874641479}
@@ -8579,22 +8580,31 @@ MonoBehaviour:
   spawnWaveList:
   - startTimeSeconds: 0
     spawnInterval: 2
+    burgerChance: 0
   - startTimeSeconds: 60
     spawnInterval: 1.25
+    burgerChance: 0
   - startTimeSeconds: 120
     spawnInterval: 0.83
+    burgerChance: 0.15
   - startTimeSeconds: 240
     spawnInterval: 0.63
+    burgerChance: 0.15
   - startTimeSeconds: 360
     spawnInterval: 0.5
+    burgerChance: 0.15
   - startTimeSeconds: 480
     spawnInterval: 0.4
+    burgerChance: 0.15
   - startTimeSeconds: 600
     spawnInterval: 0.33
+    burgerChance: 0.2
   - startTimeSeconds: 720
     spawnInterval: 0.29
+    burgerChance: 0.2
   - startTimeSeconds: 840
     spawnInterval: 0.5
+    burgerChance: 0.2
 --- !u!1 &2095693702
 GameObject:
   m_ObjectHideFlags: 0

@@ -7,4 +7,5 @@ public class SpawnWave
 {
     public float startTimeSeconds; // when this row starts (minute x 60)
     public float spawnInterval;    // seconds between spawns (1 / enemies per second)
+    [Range(0f, 1f)] public float burgerChance; // chance that a spawn in this row is a burger instead of a pizza
 }

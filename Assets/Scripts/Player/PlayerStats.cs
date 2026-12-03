@@ -24,9 +24,39 @@ public class PlayerStats : MonoBehaviour
     [SerializeField] private float damageTakenDecreasePerLevel = 0.08f;
     [SerializeField] private float pickupRangeIncreasePerLevel = 0.3f;
 
+    private float slowMultiplier = 1f; // 1 = not slowed (set by enemies like the burger)
+    private float slowTimer;           // seconds left until the slow ends
+
+    private void Update()
+    {
+        HandleSlowTimer();
+    }
+
+    // Counts the slow down, and removes it when the time is up
+    private void HandleSlowTimer()
+    {
+        if (slowTimer > 0)
+        {
+            slowTimer -= Time.deltaTime;
+            if (slowTimer <= 0)
+            {
+                slowTimer = 0;
+                slowMultiplier = 1f;
+            }
+        }
+    }
+
+    // Called by EnemySlow while an enemy touches the chef.
+    // Touching again only restarts the timer, so slows don't stack.
+    public void ApplySlow(float multiplier, float duration)
+    {
+        slowMultiplier = multiplier;
+        slowTimer = duration;
+    }
+
     public float GetMoveSpeed()
     {
-        return baseMoveSpeed * moveSpeedMultiplier;
+        return baseMoveSpeed * moveSpeedMultiplier * slowMultiplier;
     }
 
     public float GetDamageMultiplier()
