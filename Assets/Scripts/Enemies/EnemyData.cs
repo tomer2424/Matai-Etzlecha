@@ -16,6 +16,7 @@ public class EnemyData : ScriptableObject
     public float moveSpeed;
     public float damage;
     public int xpDropped;
+    public float stopDistance; // 0 = never stops
 
     [Range(0f, 1f)] public float hitLineChance;
     public string[] hitLines;

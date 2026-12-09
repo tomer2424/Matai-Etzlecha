@@ -6,11 +6,13 @@ public class EnemySpawner : MonoBehaviour
     [Header("Components")]
     [SerializeField] private EnemyMovement pizzaPrefab;
     [SerializeField] private EnemyMovement burgerPrefab;
+    [SerializeField] private EnemyMovement spaghettiPrefab;
     [SerializeField] private Camera mainCam;
     [SerializeField] private Transform enemiesFolder;
     [SerializeField] private CoinSpawner coinSpawner;
     [SerializeField] private FloatingTextManager floatingTextManager;
     [SerializeField] private WaveDirector waveDirector;
+    [SerializeField] private MeatballSpawner meatballSpawner;
 
     private float spawnInterval;
     private float timerToNextSpawn = 1.5f;
@@ -21,12 +23,14 @@ public class EnemySpawner : MonoBehaviour
 
     private ObjectPool<EnemyMovement> pizzaPool;
     private ObjectPool<EnemyMovement> burgerPool;
-    [SerializeField] private int maxEnemyAmount = 250; // pizzas and burgers together
+    private ObjectPool<EnemyMovement> spaghettiPool;
+    [SerializeField] private int maxEnemyAmount = 250; // pizzas, spaghetti and burgers together
 
     private void Awake()
     {
         pizzaPool = new ObjectPool<EnemyMovement>(CreateNewPizza, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
         burgerPool = new ObjectPool<EnemyMovement>(CreateNewBurger, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
+        spaghettiPool = new ObjectPool<EnemyMovement>(CreateNewSpaghetti, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
     }
 
     // Each pool needs its own create function, so it knows which prefab to make
@@ -40,6 +44,11 @@ public class EnemySpawner : MonoBehaviour
         return CreateNewEnemy(burgerPrefab, burgerPool);
     }
 
+    private EnemyMovement CreateNewSpaghetti()
+    {
+        return CreateNewEnemy(spaghettiPrefab, spaghettiPool);
+    }
+
     // Creates one enemy and gives it what it needs from the scene, once
     private EnemyMovement CreateNewEnemy(EnemyMovement prefab, ObjectPool<EnemyMovement> pool)
     {
@@ -48,6 +57,10 @@ public class EnemySpawner : MonoBehaviour
         enemyHealth.SetPool(pool); // it goes back to the pool it came from
         enemyHealth.SetCoinSpawner(coinSpawner);
         enemyHealth.SetFloatingTextManager(floatingTextManager);
+        if (newEnemy.gameObject.TryGetComponent(out EnemyShooter enemyShooter))
+        {
+            enemyShooter.SetMeatballSpawner(meatballSpawner);
+        }
         return newEnemy;
     }
     private void OnEnemyTaken(EnemyMovement enemy)
@@ -81,7 +94,7 @@ public class EnemySpawner : MonoBehaviour
         timerToNextSpawn -= Time.deltaTime;
         while (timerToNextSpawn <= 0)
         {
-            if (pizzaPool.CountActive + burgerPool.CountActive < maxEnemyAmount)
+            if (pizzaPool.CountActive + burgerPool.CountActive + spaghettiPool.CountActive < maxEnemyAmount)
             {
                 SpawnEnemy();
             }
@@ -114,7 +127,13 @@ public class EnemySpawner : MonoBehaviour
     private ObjectPool<EnemyMovement> ChoosePool()
     {
         // Random.value gives a random number between 0 and 1
-        if (Random.value < waveDirector.GetBurgerChance())
+        float roll = Random.value;
+
+        if (roll < waveDirector.GetSpaghettiChance())
+        {
+            return spaghettiPool;
+        }
+        else if (roll < waveDirector.GetBurgerChance() + waveDirector.GetSpaghettiChance())
         {
             return burgerPool;
         }

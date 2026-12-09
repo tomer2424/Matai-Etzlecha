@@ -10,6 +10,7 @@ public class EnemyMovement : MonoBehaviour
 
     private const string playerTag = "Player";
     private float moveSpeed;
+    private float stopDistance;
 
     [SerializeField] private float despawnDistance = 40f;
 
@@ -18,6 +19,7 @@ public class EnemyMovement : MonoBehaviour
         playerRB = GameObject.FindGameObjectWithTag(playerTag).GetComponent<Rigidbody2D>();
         rb = GetComponent<Rigidbody2D>();
         moveSpeed = enemyData.moveSpeed;
+        stopDistance = enemyData.stopDistance;
         enemyHealth = GetComponent<EnemyHealth>();
     }
 
@@ -28,6 +30,12 @@ public class EnemyMovement : MonoBehaviour
         if (direction.sqrMagnitude > despawnDistance * despawnDistance)
         {
             enemyHealth.ReturnToPoolIfFarFromPlayer();
+            return;
+        }
+
+        if (stopDistance > 0 && direction.sqrMagnitude < stopDistance * stopDistance)
+        {
+            rb.linearVelocity = Vector2.zero;
             return;
         }
 

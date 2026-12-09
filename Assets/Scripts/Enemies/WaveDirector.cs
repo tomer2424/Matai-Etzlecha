@@ -58,6 +58,16 @@ public class WaveDirector : MonoBehaviour
         return currentWave.burgerChance;
     }
 
+    public float GetSpaghettiChance()
+    {
+        SpawnWave currentWave = GetCurrentWave();
+        if (currentWave == null)
+        {
+            return 0f;
+        }
+        return currentWave.spaghettiChance;
+    }
+
 
     public float GetHealthMultiplier()
     {

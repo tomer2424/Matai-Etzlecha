@@ -5214,6 +5214,51 @@ Transform:
   m_Children: []
   m_Father: {fileID: 729775749}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1152899514
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1152899516}
+  - component: {fileID: 1152899515}
+  m_Layer: 0
+  m_Name: MeatballFolder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1152899515
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152899514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9da2897f03966ce4cbfe0f93a6e45f83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MeatballSpawner
+  meatballPrefab: {fileID: 659343672412345654, guid: 800a2b12aa7ea204889a816743bdb34a, type: 3}
+--- !u!4 &1152899516
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152899514}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.649, y: 0.40867, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!61 &1154209172
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9047,7 +9092,7 @@ Transform:
   m_GameObject: {fileID: 2060335637}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 2.18, y: 4.35, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9175,11 +9220,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   pizzaPrefab: {fileID: 7256272260187141826, guid: a08bf1259e1967440895e5e42cacee09, type: 3}
   burgerPrefab: {fileID: 7256272260187141826, guid: 43504df94d684b7ca18ed0e98d0a53ff, type: 3}
+  spaghettiPrefab: {fileID: 7256272260187141826, guid: 6644ca8c93f59424b88d511bb82a4bc2, type: 3}
   mainCam: {fileID: 519420031}
   enemiesFolder: {fileID: 2061712451}
   coinSpawner: {fileID: 1874641479}
   floatingTextManager: {fileID: 159326660}
   waveDirector: {fileID: 2071484751}
+  meatballSpawner: {fileID: 1152899515}
   halfMapSize: 100
   spaceFromWall: 2
   maxEnemyAmount: 250
@@ -9216,30 +9263,39 @@ MonoBehaviour:
   - startTimeSeconds: 0
     spawnInterval: 2
     burgerChance: 0
+    spaghettiChance: 0
   - startTimeSeconds: 60
     spawnInterval: 1.25
     burgerChance: 0
+    spaghettiChance: 0
   - startTimeSeconds: 120
     spawnInterval: 0.83
     burgerChance: 0.15
+    spaghettiChance: 0
   - startTimeSeconds: 240
     spawnInterval: 0.63
     burgerChance: 0.15
+    spaghettiChance: 0.1
   - startTimeSeconds: 360
     spawnInterval: 0.5
     burgerChance: 0.15
+    spaghettiChance: 0.1
   - startTimeSeconds: 480
     spawnInterval: 0.4
     burgerChance: 0.15
+    spaghettiChance: 0.1
   - startTimeSeconds: 600
     spawnInterval: 0.33
     burgerChance: 0.2
+    spaghettiChance: 0.1
   - startTimeSeconds: 720
     spawnInterval: 0.29
     burgerChance: 0.2
+    spaghettiChance: 0.1
   - startTimeSeconds: 840
     spawnInterval: 0.5
     burgerChance: 0.2
+    spaghettiChance: 0.1
 --- !u!1 &2095693702
 GameObject:
   m_ObjectHideFlags: 0
@@ -9502,6 +9558,7 @@ SceneRoots:
   - {fileID: 2061712451}
   - {fileID: 1791583583}
   - {fileID: 1874641480}
+  - {fileID: 1152899516}
   - {fileID: 159326661}
   - {fileID: 1359312608}
   - {fileID: 1834276348}
