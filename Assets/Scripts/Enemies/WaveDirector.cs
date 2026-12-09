@@ -48,14 +48,14 @@ public class WaveDirector : MonoBehaviour
         return currentWave.spawnInterval;
     }
 
-    public float GetBurgerChance()
+    public float GetMozzarellaChance()
     {
         SpawnWave currentWave = GetCurrentWave();
         if (currentWave == null)
         {
             return 0f;
         }
-        return currentWave.burgerChance;
+        return currentWave.mozzarellaChance;
     }
 
     public float GetSpaghettiChance()

@@ -9219,7 +9219,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   pizzaPrefab: {fileID: 7256272260187141826, guid: a08bf1259e1967440895e5e42cacee09, type: 3}
-  burgerPrefab: {fileID: 7256272260187141826, guid: 43504df94d684b7ca18ed0e98d0a53ff, type: 3}
+  mozzarellaPrefab: {fileID: 7256272260187141826, guid: 43504df94d684b7ca18ed0e98d0a53ff, type: 3}
   spaghettiPrefab: {fileID: 7256272260187141826, guid: 6644ca8c93f59424b88d511bb82a4bc2, type: 3}
   mainCam: {fileID: 519420031}
   enemiesFolder: {fileID: 2061712451}
@@ -9262,39 +9262,39 @@ MonoBehaviour:
   spawnWaveList:
   - startTimeSeconds: 0
     spawnInterval: 2
-    burgerChance: 0
+    mozzarellaChance: 0
     spaghettiChance: 0
   - startTimeSeconds: 60
     spawnInterval: 1.25
-    burgerChance: 0
+    mozzarellaChance: 0
     spaghettiChance: 0
   - startTimeSeconds: 120
     spawnInterval: 0.83
-    burgerChance: 0.15
-    spaghettiChance: 0
+    mozzarellaChance: 0.15
+    spaghettiChance: 0.1
   - startTimeSeconds: 240
     spawnInterval: 0.63
-    burgerChance: 0.15
+    mozzarellaChance: 0.15
     spaghettiChance: 0.1
   - startTimeSeconds: 360
     spawnInterval: 0.5
-    burgerChance: 0.15
+    mozzarellaChance: 0.15
     spaghettiChance: 0.1
   - startTimeSeconds: 480
     spawnInterval: 0.4
-    burgerChance: 0.15
+    mozzarellaChance: 0.15
     spaghettiChance: 0.1
   - startTimeSeconds: 600
     spawnInterval: 0.33
-    burgerChance: 0.2
+    mozzarellaChance: 0.2
     spaghettiChance: 0.1
   - startTimeSeconds: 720
     spawnInterval: 0.29
-    burgerChance: 0.2
+    mozzarellaChance: 0.2
     spaghettiChance: 0.1
   - startTimeSeconds: 840
     spawnInterval: 0.5
-    burgerChance: 0.2
+    mozzarellaChance: 0.2
     spaghettiChance: 0.1
 --- !u!1 &2095693702
 GameObject:

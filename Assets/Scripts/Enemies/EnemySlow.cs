@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// Extra component for enemies that slow the chef on touch (the burger).
+// Extra component for enemies that slow the chef on touch (the mozzarella).
 // It sits on the prefab next to EnemyMovement / EnemyHealth / EnemyDamage.
 public class EnemySlow : MonoBehaviour
 {

@@ -24,7 +24,7 @@ public class PlayerStats : MonoBehaviour
     [SerializeField] private float damageTakenDecreasePerLevel = 0.08f;
     [SerializeField] private float pickupRangeIncreasePerLevel = 0.3f;
 
-    private float slowMultiplier = 1f; // 1 = not slowed (set by enemies like the burger)
+    private float slowMultiplier = 1f; // 1 = not slowed (set by enemies like the mozzarella)
     private float slowTimer;           // seconds left until the slow ends
 
     private void Update()

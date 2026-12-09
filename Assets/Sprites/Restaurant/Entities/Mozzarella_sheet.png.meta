@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: 4e2d0eecd7164b938ab8b7d23f9a2a1c
+guid: 1f2bc7a9ab710314d9e75aed9e233efb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7133616932000188121
-    second: Burger_sheet_0
-  - first:
-      213: -206681627188042198
-    second: Burger_sheet_1
-  - first:
-      213: 140881340703079297
-    second: Burger_sheet_2
+      213: -3017428768263032212
+    second: Mozzarella_sheet_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -106,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Burger_sheet_0
+      name: Mozzarella_sheet_0
       rect:
         serializedVersion: 2
         x: 0
@@ -121,14 +115,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9f3743231df44d45a7445c28c1b77906
-      internalID: 7133616932000188121
+      spriteID: c6233a4b580ff16d0800000000000000
+      internalID: -3017428768263032212
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Burger_sheet_1
+      name: Mozzarella_sheet_1
       rect:
         serializedVersion: 2
         x: 16
@@ -141,16 +135,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 3090ab3d3f1044f79b551667f59593aa
-      internalID: -206681627188042198
+      spriteID: 05c1f280b136589448308c9b1dcc6709
+      internalID: 1403343454
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Burger_sheet_2
+      name: Mozzarella_sheet_2
       rect:
         serializedVersion: 2
         x: 32
@@ -163,16 +157,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: bff49d8e63ee47fcbd8cc1383a980ae1
-      internalID: 140881340703079297
+      spriteID: 51100fc1458d6014ebd89883bf22852c
+      internalID: -1872140728
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Burger_sheet_3
+      name: Mozzarella_sheet_3
       rect:
         serializedVersion: 2
         x: 48
@@ -187,8 +181,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: df7b89d155e94e939b2abf47d74fae1b
-      internalID: -1487131299
+      spriteID: 809e3406cb022064f80f585818a8a6fe
+      internalID: -744611890
       vertices: []
       indices: 
       edges: []
@@ -197,7 +191,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 8a8f7bdc533e4cf0a1b2abc00ac87a60
+    spriteID: 496df063651910d46a5cf14157e51468
     internalID: 0
     vertices: []
     indices: 
@@ -209,10 +203,10 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":24.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Burger_sheet_0: 7133616932000188121
-      Burger_sheet_1: -206681627188042198
-      Burger_sheet_2: 140881340703079297
-      Burger_sheet_3: -1487131299
+      Mozzarella_sheet_0: -3017428768263032212
+      Mozzarella_sheet_1: 1403343454
+      Mozzarella_sheet_2: -1872140728
+      Mozzarella_sheet_3: -744611890
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

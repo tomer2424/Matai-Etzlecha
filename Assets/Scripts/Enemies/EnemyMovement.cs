@@ -4,6 +4,7 @@ public class EnemyMovement : MonoBehaviour
 {
     private Rigidbody2D playerRB;
     private Rigidbody2D rb;
+    private Animator anim;
 
     [SerializeField] private EnemyData enemyData;
     private EnemyHealth enemyHealth;
@@ -21,6 +22,7 @@ public class EnemyMovement : MonoBehaviour
         moveSpeed = enemyData.moveSpeed;
         stopDistance = enemyData.stopDistance;
         enemyHealth = GetComponent<EnemyHealth>();
+        anim = GetComponent<Animator>();
     }
 
     private void FixedUpdate()
@@ -36,10 +38,15 @@ public class EnemyMovement : MonoBehaviour
         if (stopDistance > 0 && direction.sqrMagnitude < stopDistance * stopDistance)
         {
             rb.linearVelocity = Vector2.zero;
+            anim.SetBool("isMoving", false);
             return;
         }
 
         direction.Normalize();
+        if (stopDistance > 0)
+        {
+            anim.SetBool("isMoving", true);
+        }
         rb.linearVelocity = direction * moveSpeed;
     }
 

@@ -5,7 +5,7 @@ public class EnemySpawner : MonoBehaviour
 {
     [Header("Components")]
     [SerializeField] private EnemyMovement pizzaPrefab;
-    [SerializeField] private EnemyMovement burgerPrefab;
+    [SerializeField] private EnemyMovement mozzarellaPrefab;
     [SerializeField] private EnemyMovement spaghettiPrefab;
     [SerializeField] private Camera mainCam;
     [SerializeField] private Transform enemiesFolder;
@@ -22,14 +22,14 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] private float spaceFromWall = 2f; // keeps enemies from spawning stuck to a wall
 
     private ObjectPool<EnemyMovement> pizzaPool;
-    private ObjectPool<EnemyMovement> burgerPool;
+    private ObjectPool<EnemyMovement> mozzarellaPool;
     private ObjectPool<EnemyMovement> spaghettiPool;
-    [SerializeField] private int maxEnemyAmount = 250; // pizzas, spaghetti and burgers together
+    [SerializeField] private int maxEnemyAmount = 250; // pizzas, spaghetti and mozzarella together
 
     private void Awake()
     {
         pizzaPool = new ObjectPool<EnemyMovement>(CreateNewPizza, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
-        burgerPool = new ObjectPool<EnemyMovement>(CreateNewBurger, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
+        mozzarellaPool = new ObjectPool<EnemyMovement>(CreateNewMozzarella, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
         spaghettiPool = new ObjectPool<EnemyMovement>(CreateNewSpaghetti, OnEnemyTaken, OnEnemyReturned, DestroyEnemy);
     }
 
@@ -39,9 +39,9 @@ public class EnemySpawner : MonoBehaviour
         return CreateNewEnemy(pizzaPrefab, pizzaPool);
     }
 
-    private EnemyMovement CreateNewBurger()
+    private EnemyMovement CreateNewMozzarella()
     {
-        return CreateNewEnemy(burgerPrefab, burgerPool);
+        return CreateNewEnemy(mozzarellaPrefab, mozzarellaPool);
     }
 
     private EnemyMovement CreateNewSpaghetti()
@@ -94,7 +94,7 @@ public class EnemySpawner : MonoBehaviour
         timerToNextSpawn -= Time.deltaTime;
         while (timerToNextSpawn <= 0)
         {
-            if (pizzaPool.CountActive + burgerPool.CountActive + spaghettiPool.CountActive < maxEnemyAmount)
+            if (pizzaPool.CountActive + mozzarellaPool.CountActive + spaghettiPool.CountActive < maxEnemyAmount)
             {
                 SpawnEnemy();
             }
@@ -123,7 +123,7 @@ public class EnemySpawner : MonoBehaviour
         enemy.SetEnemyPosition(spawnLocation);
     }
 
-    // Rolls which enemy type to spawn, using the burger chance of the current wave row
+    // Rolls which enemy type to spawn, using the mozzarella chance of the current wave row
     private ObjectPool<EnemyMovement> ChoosePool()
     {
         // Random.value gives a random number between 0 and 1
@@ -133,9 +133,9 @@ public class EnemySpawner : MonoBehaviour
         {
             return spaghettiPool;
         }
-        else if (roll < waveDirector.GetBurgerChance() + waveDirector.GetSpaghettiChance())
+        else if (roll < waveDirector.GetMozzarellaChance() + waveDirector.GetSpaghettiChance())
         {
-            return burgerPool;
+            return mozzarellaPool;
         }
         return pizzaPool;
     }

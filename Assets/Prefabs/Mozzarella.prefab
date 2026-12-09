@@ -19,7 +19,7 @@ GameObject:
   - component: {fileID: 559327396434587583}
   - component: {fileID: 4821937465018273645}
   m_Layer: 7
-  m_Name: Burger
+  m_Name: Mozzarella
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -89,7 +89,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7133616932000188121, guid: 4e2d0eecd7164b938ab8b7d23f9a2a1c, type: 3}
+  m_Sprite: {fileID: -3017428768263032212, guid: 1f2bc7a9ab710314d9e75aed9e233efb, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -160,8 +160,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.5}
-  m_Size: {x: 0.8, y: 0.5}
+  m_Offset: {x: -0.005972445, y: 0.643334}
+  m_Size: {x: 0.81194484, y: 0.81194484}
   m_Direction: 0
 --- !u!114 &7256272260187141826
 MonoBehaviour:
