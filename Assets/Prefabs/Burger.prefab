@@ -176,6 +176,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMovement
   enemyData: {fileID: 11400000, guid: c6d0be14f93040d8a589d50800bb7118, type: 2}
+  despawnDistance: 40
 --- !u!114 &-8845976977013345810
 MonoBehaviour:
   m_ObjectHideFlags: 0

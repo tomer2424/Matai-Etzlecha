@@ -16,6 +16,8 @@ public class EnemySpawner : MonoBehaviour
     private float timerToNextSpawn = 1.5f;
 
     private float spawnMargin = 0.5f; // makes the enemy spawn just outside of the camera view
+    [SerializeField] private float halfMapSize = 100f;
+    [SerializeField] private float spaceFromWall = 2f; // keeps enemies from spawning stuck to a wall
 
     private ObjectPool<EnemyMovement> pizzaPool;
     private ObjectPool<EnemyMovement> burgerPool;
@@ -111,6 +113,7 @@ public class EnemySpawner : MonoBehaviour
     // Rolls which enemy type to spawn, using the burger chance of the current wave row
     private ObjectPool<EnemyMovement> ChoosePool()
     {
+        // Random.value gives a random number between 0 and 1
         if (Random.value < waveDirector.GetBurgerChance())
         {
             return burgerPool;
@@ -129,16 +132,34 @@ public class EnemySpawner : MonoBehaviour
         // Distance from the screen center to its corner, so the circle is outside the screen in every direction
         float spawnRadius = new Vector2(halfScreenWidth, halfScreenHeight).magnitude;
 
-        // Random direction with length 1 in the circle
-        Vector3 spawnDirection = Random.insideUnitCircle.normalized;
-        if (spawnDirection == Vector3.zero)
+        // The farthest a spawn point may be from the map center, in x and in y
+        float maxDistance = halfMapSize - spaceFromWall;
+
+        // Declared outside the loop, so the fallback below can still use the last try
+        Vector3 location = Vector3.zero;
+
+        for (int i = 0; i < 10;  i++)
         {
-            spawnDirection = Vector3.up;
+            // Random direction with length 1 in the circle
+            Vector3 spawnDirection = Random.insideUnitCircle.normalized;
+            if (spawnDirection == Vector3.zero)
+            {
+                spawnDirection = Vector3.up;
+            }
+
+            location = mainCam.transform.position + spawnDirection * (spawnRadius + spawnMargin);
+            location.z = 0;
+
+            // Inside the map = x and y are each inside the walls (Abs checks both sides at once)
+            if (Mathf.Abs(location.x) < maxDistance && Mathf.Abs(location.y) < maxDistance)
+            {
+                return location;
+            }
         }
 
-        Vector3 location = mainCam.transform.position + spawnDirection * (spawnRadius + spawnMargin);
-        location.z = 0;
-
+        // Fallback: all tries were outside, so push the last point inside the walls
+        location.x = Mathf.Clamp(location.x, -maxDistance, maxDistance);
+        location.y = Mathf.Clamp(location.y, -maxDistance, maxDistance);
         return location;
     }
 }

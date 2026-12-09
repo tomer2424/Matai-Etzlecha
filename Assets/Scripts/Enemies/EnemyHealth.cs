@@ -38,6 +38,12 @@ public class EnemyHealth : MonoBehaviour
         this.pool = pool;
     }
 
+    public void ReturnToPoolIfFarFromPlayer()
+    {
+        isDead = true;
+        pool.Release(enemyMovement);
+    }
+
     public void SetFloatingTextManager(FloatingTextManager floatingTextManager)
     {
         this.floatingTextManager = floatingTextManager;

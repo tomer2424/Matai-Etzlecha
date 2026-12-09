@@ -2226,7 +2226,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1dd0bb3cdeb1d3948b6dca792715b419, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenu
-  pauseMenuPanel: {fileID: 0}
+  pauseMenuPanel: {fileID: 1847049406}
 --- !u!1 &503319270
 GameObject:
   m_ObjectHideFlags: 0
@@ -8097,7 +8097,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1847049407
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9180,6 +9180,8 @@ MonoBehaviour:
   coinSpawner: {fileID: 1874641479}
   floatingTextManager: {fileID: 159326660}
   waveDirector: {fileID: 2071484751}
+  halfMapSize: 100
+  spaceFromWall: 2
   maxEnemyAmount: 250
 --- !u!4 &2071484750
 Transform:
