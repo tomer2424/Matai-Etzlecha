@@ -14,16 +14,23 @@ public class EnemyHealth : MonoBehaviour
     private EnemyMovement enemyMovement;
     private CoinSpawner coinSpawner;
     private HitFlash hitFlash;
+    private Animator anim;
+    private Collider2D col;
 
     private string[] hitLines;
     private string[] giveUpLines;
     private float hitLineChance;
     private FloatingTextManager floatingTextManager;
 
+    [SerializeField] private float giveUpDuration = 0.2f;
+    private float timer;
+
     private int xpDropped;
 
     private void Awake()
     {
+        anim = GetComponent<Animator>();
+        col = GetComponent<Collider2D>();
         hitFlash = GetComponent<HitFlash>();
         enemyMovement = GetComponent<EnemyMovement>();
         maxHealth = enemyData.maxHealth;
@@ -31,6 +38,11 @@ public class EnemyHealth : MonoBehaviour
         giveUpLines = enemyData.giveUpLines;
         hitLineChance = enemyData.hitLineChance;
         xpDropped = enemyData.xpDropped;
+    }
+
+    private void Update()
+    {
+        HandleGiveUpTimer();
     }
 
     public void SetPool(ObjectPool<EnemyMovement> pool)
@@ -85,12 +97,35 @@ public class EnemyHealth : MonoBehaviour
         floatingTextManager.ShowRandomText(giveUpLines, transform.position);
         coinSpawner.SpawnCoin(transform.position, xpDropped);
         isDead = true;
-        pool.Release(enemyMovement);
+        anim.SetTrigger("giveUp");
+        col.enabled = false;
+        timer = giveUpDuration;
+        // the release from the pool is in the HandleGiveUpTimer method
+    }
+
+    private void HandleGiveUpTimer()
+    {
+        if (isDead)
+        {
+            timer -= Time.deltaTime;
+            if (timer <= 0)
+            {
+                pool.Release(enemyMovement);
+            }
+        }
+    }
+
+
+    public bool GetIsDead()
+    {
+        return isDead;
     }
 
     private void OnEnable()
     {
         isDead = false;
         health = maxHealth;
+        col.enabled = true;
+        timer = giveUpDuration;
     }
 }

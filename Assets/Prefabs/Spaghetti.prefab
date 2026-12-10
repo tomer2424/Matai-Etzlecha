@@ -189,6 +189,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyInsistence
   enemyData: {fileID: 11400000, guid: bebf359db2fc2c24f9231478637fe5a1, type: 2}
+  giveUpDuration: 0.2
 --- !u!114 &107152848435331535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -215,6 +216,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e092310cf941c9e48b05a78b5a24245b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShooter
+  meatballDamage: 8
+  fireInterval: 2.5
+  shootRange: 6
 --- !u!95 &559327396434587583
 Animator:
   serializedVersion: 7

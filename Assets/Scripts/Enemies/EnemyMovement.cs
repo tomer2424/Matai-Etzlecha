@@ -27,6 +27,12 @@ public class EnemyMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (enemyHealth.GetIsDead())
+        {
+            rb.linearVelocity = Vector2.zero;
+            return;
+        }
+
         Vector2 direction = (playerRB.position - rb.position);
 
         if (direction.sqrMagnitude > despawnDistance * despawnDistance)

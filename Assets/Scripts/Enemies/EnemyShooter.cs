@@ -5,6 +5,7 @@ public class EnemyShooter : MonoBehaviour
     private Rigidbody2D playerRB;
     private Rigidbody2D rb;
     private MeatballSpawner meatballSpawner;
+    private EnemyHealth enemyHealth;
 
     private const string playerTag = "Player";
 
@@ -18,6 +19,7 @@ public class EnemyShooter : MonoBehaviour
     {
         playerRB = GameObject.FindGameObjectWithTag(playerTag).GetComponent<Rigidbody2D>();
         rb = GetComponent<Rigidbody2D>();
+        enemyHealth = GetComponent<EnemyHealth>();
     }
 
     private void Update()
@@ -27,6 +29,11 @@ public class EnemyShooter : MonoBehaviour
 
     private void HandleShooting()
     {
+        if (enemyHealth.GetIsDead())
+        {
+            return;
+        }
+
         Vector2 direction = (playerRB.position - rb.position);
         timer -= Time.deltaTime;
         if (timer <= 0 && direction.sqrMagnitude < shootRange * shootRange)

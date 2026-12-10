@@ -189,6 +189,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyInsistence
   enemyData: {fileID: 11400000, guid: 1ff4af20512a93d469289682acbd1d89, type: 2}
+  giveUpDuration: 0.2
 --- !u!114 &-6323873083725105428
 MonoBehaviour:
   m_ObjectHideFlags: 0
