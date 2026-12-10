@@ -13,6 +13,7 @@ public class PlayerHealth : MonoBehaviour
 
     private PlayerStats playerStats;
     private HitFlash hitFlash;
+    private HealEffect healEffect;
 
     public UnityEvent<float> onHealthChanged;
     public UnityEvent onDeath;
@@ -21,6 +22,7 @@ public class PlayerHealth : MonoBehaviour
     {
         playerStats = GetComponent<PlayerStats>();
         hitFlash = GetComponent<HitFlash>();
+        healEffect = GetComponent<HealEffect>();
     }
 
     private void Update()
@@ -86,6 +88,7 @@ public class PlayerHealth : MonoBehaviour
     {
         health += Mathf.Min(amountToHeal, maxHealth - health);
         onHealthChanged.Invoke(health / maxHealth);
+        healEffect.ShowHealEffect();
     }
 
     public bool IsMaxHealth()
