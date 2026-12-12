@@ -3,6 +3,8 @@ using UnityEngine.Pool;
 
 public class EnemyHealth : MonoBehaviour
 {
+    [SerializeField] private AudioClip enemyHitClip;
+
     [SerializeField] private EnemyData enemyData;
 
     private float health;
@@ -76,6 +78,7 @@ public class EnemyHealth : MonoBehaviour
     {
         if (!isDead)
         {
+            SoundManager.instance.PlaySound(enemyHitClip);
             health -= damage;
             if (health <= 0)
             {

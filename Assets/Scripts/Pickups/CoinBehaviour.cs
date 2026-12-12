@@ -3,6 +3,8 @@ using UnityEngine.Pool;
 
 public class CoinBehaviour : MonoBehaviour
 {
+    [SerializeField] AudioClip pickUpSound;
+
     private SpriteRenderer sr;
     [SerializeField] private Sprite bronzeCoin;
     [SerializeField] private Sprite silverCoin;
@@ -45,6 +47,7 @@ public class CoinBehaviour : MonoBehaviour
         if (!wasCollected && collision.TryGetComponent(out LevelSystem levelSystem))
         {
             wasCollected = true;
+            SoundManager.instance.PlaySound(pickUpSound);
             levelSystem.AddXP(xp);
             pool.Release(this);
         }

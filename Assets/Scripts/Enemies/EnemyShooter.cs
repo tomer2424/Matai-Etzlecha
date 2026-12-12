@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class EnemyShooter : MonoBehaviour
 {
+    [SerializeField] private AudioClip shootClip;
+
     private Rigidbody2D playerRB;
     private Rigidbody2D rb;
     private MeatballSpawner meatballSpawner;
@@ -50,6 +52,7 @@ public class EnemyShooter : MonoBehaviour
 
     private void Fire()
     {
+        SoundManager.instance.PlaySound(shootClip);
         meatballSpawner.SpawnMeatball(transform.position + Vector3.up * 0.9f, playerRB.position - rb.position, meatballDamage);
     }
 

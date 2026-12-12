@@ -188,6 +188,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7481e43c132ab9b4ab8f6655afc1c2db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyInsistence
+  enemyHitClip: {fileID: 8300000, guid: 2fbbcedb037407b41a5731ad982bdf83, type: 3}
   enemyData: {fileID: 11400000, guid: bebf359db2fc2c24f9231478637fe5a1, type: 2}
   giveUpDuration: 0.2
 --- !u!114 &107152848435331535
@@ -216,6 +217,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e092310cf941c9e48b05a78b5a24245b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShooter
+  shootClip: {fileID: 8300000, guid: 90f33a7dbe4673a4b81a73fd6a3b8bed, type: 3}
   meatballDamage: 8
   fireInterval: 2.5
   shootRange: 6

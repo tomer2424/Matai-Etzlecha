@@ -3,6 +3,8 @@ using UnityEngine;
 // Third weapon: boiling soup spills on a random enemy in range and hits everyone in the splash.
 public class PotWeapon : WeaponBase
 {
+    [SerializeField] private AudioClip spillClip;
+
     [SerializeField] private float range = 6f;
     [SerializeField] private GameObject splashPrefab;
     [SerializeField] private float splashShowTime = 0.4f;
@@ -22,6 +24,7 @@ public class PotWeapon : WeaponBase
             Collider2D enemy = enemiesDetected[indexToPick];
 
             GameObject splash = Instantiate(splashPrefab, enemy.transform.position, Quaternion.identity);
+            SoundManager.instance.PlaySound(spillClip);
             splash.transform.localScale = new Vector3(areaOfEffect, areaOfEffect, 1);
             Destroy(splash, splashShowTime);
 

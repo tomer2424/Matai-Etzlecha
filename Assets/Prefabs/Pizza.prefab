@@ -188,6 +188,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7481e43c132ab9b4ab8f6655afc1c2db, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyInsistence
+  enemyHitClip: {fileID: 8300000, guid: 2fbbcedb037407b41a5731ad982bdf83, type: 3}
   enemyData: {fileID: 11400000, guid: 1ff4af20512a93d469289682acbd1d89, type: 2}
   giveUpDuration: 0.2
 --- !u!114 &-6323873083725105428

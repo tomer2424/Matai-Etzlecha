@@ -4,6 +4,8 @@ using UnityEngine.Pool;
 
 public class KnifeWeapon : WeaponBase
 {
+    [SerializeField] private AudioClip throwClip;
+
     [Header("Components")]
     [SerializeField] private BulletBehaviour knifeWeaponPrefab;
     [SerializeField] private Transform knifeWeaponFolder;
@@ -113,6 +115,7 @@ public class KnifeWeapon : WeaponBase
     {
         Vector2 direction = enemyTarget.transform.position - transform.position;
         BulletBehaviour knife = knifeWeaponPool.Get();
+        SoundManager.instance.PlaySound(throwClip);
         knife.LaunchBullet(direction, transform.position, damage * playerStats.GetDamageMultiplier());
     }
 

@@ -3,6 +3,8 @@ using UnityEngine.Events;
 
 public class PlayerHealth : MonoBehaviour
 {
+    [SerializeField] private AudioClip playerHitClip;
+
     private float health;
     [SerializeField] private float maxHealth = 100f;
     [SerializeField] private float maxHealthIncreasePerLevel = 15f;
@@ -62,6 +64,7 @@ public class PlayerHealth : MonoBehaviour
             StartImmunity();
             health -= damage * playerStats.GetDamageTakenMultiplier();
             hitFlash.Flash();
+            SoundManager.instance.PlaySound(playerHitClip);
             onHealthChanged.Invoke(health / maxHealth);
             Debug.Log("Health left: " + health);
             if (health <= 0)
