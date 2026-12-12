@@ -56,7 +56,7 @@ public class CardSelectScreen : MonoBehaviour
             if (i < cardsToRoll)
             {
                 cards[i].SetActive(true);
-                cardsText[i].text = upgradesRolled[i].Title + "\n" + upgradesRolled[i].Description;
+                cardsText[i].text = upgradesRolled[i].Title + "\n" + "\n" + upgradesRolled[i].Description;
             }
             else
             {
