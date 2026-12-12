@@ -2078,7 +2078,7 @@ MonoBehaviour:
   - weapon: {fileID: 0}
     cardType: 2
     title: Beef Up
-    description: +15 max patience
+    description: +15 max health
     onChosen:
       m_PersistentCalls:
         m_Calls:
