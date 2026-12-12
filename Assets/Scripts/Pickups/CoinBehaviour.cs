@@ -2,11 +2,20 @@ using UnityEngine;
 using UnityEngine.Pool;
 
 public class CoinBehaviour : MonoBehaviour
-{ 
+{
+    private SpriteRenderer sr;
+    [SerializeField] private Sprite bronzeCoin;
+    [SerializeField] private Sprite silverCoin;
+
     private ObjectPool<CoinBehaviour> pool;
 
     private bool wasCollected;
     private int xp;
+
+    private void Awake()
+    {
+        sr = GetComponent<SpriteRenderer>();
+    }
 
     public void SetPool(ObjectPool<CoinBehaviour> pool)
     {
@@ -16,6 +25,19 @@ public class CoinBehaviour : MonoBehaviour
     public void SetXPAmount(int xpAmount)
     {
         xp = xpAmount;
+        PickSprite();
+    }
+
+    private void PickSprite()
+    {
+        if (xp == 1)
+        {
+            sr.sprite = bronzeCoin;
+        }
+        else
+        {
+            sr.sprite = silverCoin;
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

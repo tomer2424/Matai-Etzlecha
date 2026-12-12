@@ -15,6 +15,8 @@ public class CardSelectScreen : MonoBehaviour
     [SerializeField] private TextMeshProUGUI[] cardsText;
     [SerializeField] private GameObject[] cards;
 
+    [SerializeField] private UpgradeOption backUpCard; // in case all of the other cards are taken 
+
     private void HandleCards()
     {
         RollCards();
@@ -29,6 +31,11 @@ public class CardSelectScreen : MonoBehaviour
             {
                 tempUpgradeList.Add(upgrade);
             }
+        }
+
+        if (tempUpgradeList.Count <= 0)
+        {
+            tempUpgradeList.Add(backUpCard);
         }
 
         cardsToRoll = Mathf.Min(upgradesRolled.Length, tempUpgradeList.Count);

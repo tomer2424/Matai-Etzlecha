@@ -12,6 +12,9 @@ public class UpgradeOption
     [SerializeField] private string description;
     [SerializeField] private UnityEvent onChosen;
 
+    [SerializeField] private int maxCardLevel = 5;
+    private int currentCardLevel = 1;
+
     private enum CardType
     {
         NewWeapon,
@@ -24,12 +27,13 @@ public class UpgradeOption
 
     public void Apply()
     {
+        currentCardLevel += 1;
         onChosen.Invoke();
     }
 
     public bool IsAvailable()
     {
-        if (cardType == CardType.PassivePlayerUpgrade)
+        if (cardType == CardType.PassivePlayerUpgrade && currentCardLevel <= maxCardLevel)
         {
             return true;
         }

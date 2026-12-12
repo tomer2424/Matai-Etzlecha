@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 0ca9aa4010e4b164e8a8b98047869957
+guid: ee382c121a18459ba9d1666cb566babd
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -100,7 +100,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Coin_0
+      name: Coin_Silver_0
       rect:
         serializedVersion: 2
         x: 0
@@ -115,7 +115,7 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d81b24142116aa1d0800000000000000
+      spriteID: 4629563acbfd4c9780cb692eb8f85b96
       internalID: -3338749442709606003
       vertices: []
       indices: 
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 72f1c06daae449a38f0ba67028ea7376
     internalID: 0
     vertices: []
     indices: 

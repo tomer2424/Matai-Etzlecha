@@ -127,5 +127,6 @@ public class EnemyHealth : MonoBehaviour
         health = maxHealth;
         col.enabled = true;
         timer = giveUpDuration;
+        anim.Play(0, -1, Random.value); // makes the walking animation start at a random frame in the animation
     }
 }

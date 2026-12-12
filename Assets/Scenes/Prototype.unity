@@ -2018,6 +2018,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 0}
     cardType: 2
     title: Beat the Meat
@@ -2037,6 +2038,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 0}
     cardType: 2
     title: Fast Food
@@ -2056,6 +2058,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 0}
     cardType: 2
     title: Kevlar Apron
@@ -2075,6 +2078,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 0}
     cardType: 2
     title: Beef Up
@@ -2094,6 +2098,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 0}
     cardType: 2
     title: 5 Second Rule
@@ -2113,6 +2118,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 831779746}
     cardType: 0
     title: Frying Pan
@@ -2132,6 +2138,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 1567232060}
     cardType: 0
     title: Soup Pot
@@ -2151,6 +2158,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 807985686}
     cardType: 1
     title: Knife
@@ -2170,6 +2178,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 831779746}
     cardType: 1
     title: Pan
@@ -2189,6 +2198,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+    maxCardLevel: 5
   - weapon: {fileID: 1567232060}
     cardType: 1
     title: Soup Pot
@@ -2208,6 +2218,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 1
           m_CallState: 2
+    maxCardLevel: 5
   cardsText:
   - {fileID: 683351463}
   - {fileID: 1803305740}
@@ -2216,6 +2227,27 @@ MonoBehaviour:
   - {fileID: 786486686}
   - {fileID: 1096343724}
   - {fileID: 567705222}
+  backUpCard:
+    weapon: {fileID: 0}
+    cardType: 2
+    title: Chef's Snack
+    description: +30 health
+    onChosen:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 263864204}
+          m_TargetAssemblyTypeName: PlayerHealth, Assembly-CSharp
+          m_MethodName: Heal
+          m_Mode: 4
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 30
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    maxCardLevel: 5
 --- !u!114 &485761686
 MonoBehaviour:
   m_ObjectHideFlags: 0
