@@ -399,38 +399,39 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Junk food came alive, and it''s coming for the chef!
+  m_text: 'The Italian food has risen against the chef.
 
+    
 
-
-    MOVE: W A
-    S D
+    MOVE: W A S
+    D          PAUSE: ESC
 
     Your kitchen tools attack on their own.
 
+    
 
+    Hit
+    the food until it gives up. It drops a coin.
 
-    Hit food until it gives
-    up. It drops a coin (a tip).
+    Collect coins to level up
+    and pick 1 of 3 upgrades.
 
-    Collect coins to level up, then pick 1 of 3
-    upgrades:
+    
 
-    new tools, stronger tools, or a better chef.
+    HOW TO HEAL: there are 4 food bars scattered
+    across the map
 
+    but they are far away!
 
+    Stand on a bar''s rug to heal.
+    Each bar''s food runs out,
 
-    Low on health?
-    Find a food station on the map
+    so save them for when you really need them.
 
-    and stand on its rug to heal. Each station''s
-    food runs out!
+    
 
-
-
-    Survive 15 minutes to win.
-
-'
+    Survive
+    15 minutes to win!'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ddda301c7f5e12d40a59f9d1f77165b3, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

@@ -99,6 +99,17 @@ public class PlayerHealth : MonoBehaviour
         return (health >= maxHealth);
     }
 
+    // used by BalanceLogger
+    public float GetHealth()
+    {
+        return health;
+    }
+
+    public float GetMaxHealth()
+    {
+        return maxHealth;
+    }
+
     private void OnEnable()
     {
         isDead = false;

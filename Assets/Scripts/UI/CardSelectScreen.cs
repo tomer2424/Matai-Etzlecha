@@ -82,6 +82,7 @@ public class CardSelectScreen : MonoBehaviour
     public void OnCardButtonPress(int cardIndex)
     {
         upgradesRolled[cardIndex].Apply();
+        BalanceLogger.LogCard(upgradesRolled[cardIndex].Title); // DEBUG: remove together with BalanceLogger
         pendingChoices--;
 
         // Close the screen only after every pending level up got its card

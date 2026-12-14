@@ -99,7 +99,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 2668f62f931b489438bfd13ef55a03a6, type: 3}
   - {fileID: 21300000, guid: f0b07697febddbc4ea83ce0fb1fe2f55, type: 3}
   healPerSecond: 5
-  maxFood: 90
+  maxFood: 60
 --- !u!1 &6346165440050420339
 GameObject:
   m_ObjectHideFlags: 0

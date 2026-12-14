@@ -40,4 +40,10 @@ public class LevelSystem : MonoBehaviour
     {
         AddXP(GetXPToLevelUp() - currentXP);
     }
+
+    // used by BalanceLogger
+    public int GetLevel()
+    {
+        return currentLevel;
+    }
 }

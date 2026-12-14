@@ -83,4 +83,10 @@ public abstract class WeaponBase : MonoBehaviour
     {
         return currentLevel >= maxLevel;
     }
+
+    // used by BalanceLogger
+    public int GetLevel()
+    {
+        return currentLevel;
+    }
 }

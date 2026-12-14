@@ -61,4 +61,10 @@ public class HealingStation : MonoBehaviour
     {
         currentFood = maxFood;
     }
+
+    // used by BalanceLogger
+    public float GetFoodLeft()
+    {
+        return currentFood;
+    }
 }

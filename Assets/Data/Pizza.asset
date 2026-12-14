@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Pizza
   maxHealth: 10
-  moveSpeed: 2.5
+  moveSpeed: 3
   damage: 5
   xpDropped: 1
   hitLineChance: 0.3

@@ -5207,6 +5207,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1132044560}
   - component: {fileID: 1132044559}
+  - component: {fileID: 1132044561}
   m_Layer: 0
   m_Name: Debug
   m_TagString: Untagged
@@ -5244,6 +5245,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1132044561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1132044558}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e8f9dea444135041b304cd8e548609a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BalanceLogger
+  logEverySeconds: 60
 --- !u!1 &1148939548
 GameObject:
   m_ObjectHideFlags: 0
@@ -9273,23 +9287,23 @@ MonoBehaviour:
     mozzarellaChance: 0.15
     spaghettiChance: 0.1
   - startTimeSeconds: 360
-    spawnInterval: 0.5
+    spawnInterval: 0.45
     mozzarellaChance: 0.15
     spaghettiChance: 0.1
   - startTimeSeconds: 480
-    spawnInterval: 0.4
+    spawnInterval: 0.35
     mozzarellaChance: 0.15
     spaghettiChance: 0.1
   - startTimeSeconds: 600
-    spawnInterval: 0.33
+    spawnInterval: 0.28
     mozzarellaChance: 0.2
     spaghettiChance: 0.1
   - startTimeSeconds: 720
-    spawnInterval: 0.29
+    spawnInterval: 0.22
     mozzarellaChance: 0.2
     spaghettiChance: 0.1
   - startTimeSeconds: 840
-    spawnInterval: 0.5
+    spawnInterval: 0.18
     mozzarellaChance: 0.2
     spaghettiChance: 0.1
 --- !u!1 &2095693702
