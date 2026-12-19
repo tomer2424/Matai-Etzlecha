@@ -31,9 +31,9 @@ public class PotWeapon : WeaponBase
             Collider2D[] enemiesAffected = Physics2D.OverlapCircleAll(enemy.transform.position, areaOfEffect, whatIsEnemy);
             foreach (Collider2D enemyAffected in enemiesAffected)
             {
-                if (enemyAffected.TryGetComponent(out EnemyHealth enemyHealth))
+                if (enemyAffected.TryGetComponent(out IDamageable damageable))
                 {
-                    enemyHealth.TakeDamage(damage * playerStats.GetDamageMultiplier());
+                    damageable.TakeDamage(damage * playerStats.GetDamageMultiplier());
                 }
             }
         }
