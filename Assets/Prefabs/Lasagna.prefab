@@ -213,7 +213,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BossHealth
   enemyHitClip: {fileID: 8300000, guid: 2fbbcedb037407b41a5731ad982bdf83, type: 3}
   enemyData: {fileID: 11400000, guid: 352e676dcdf3b4e4b8f676af84be2cad, type: 2}
+  winDelay: 1.5
   onHealthChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  onBossDefeated:
     m_PersistentCalls:
       m_Calls: []
 --- !u!114 &3714566634077991380
@@ -244,10 +248,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BossShooter
   shootClip: {fileID: 8300000, guid: 90f33a7dbe4673a4b81a73fd6a3b8bed, type: 3}
+  meatballSpawner: {fileID: 0}
   meatballDamage: 8
   meatballCount: 5
   spreadAngle: 15
-  fireInterval: 3
+  fireInterval: 1.5
   mouthOffest: {x: -0.4, y: 1.5, z: 0}
 --- !u!95 &2607226263622685142
 Animator:

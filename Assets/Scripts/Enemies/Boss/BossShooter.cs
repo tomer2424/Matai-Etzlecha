@@ -15,11 +15,11 @@ public class BossShooter : MonoBehaviour
     [SerializeField] private float meatballDamage = 8f;
     [SerializeField] private int meatballCount = 5;
     [SerializeField] private float spreadAngle = 15;
-    [SerializeField] private float fireInterval = 3f;
+    [SerializeField] private float fireInterval = 1.5f;
     [SerializeField] private Vector3 mouthOffest = new Vector3(-0.4f, 1.5f, 0);
     private float timer;
     private float startFraction = 0.66f;
-    private float stopFraction = 0.33f;
+    //private float stopFraction = 0.33f;
 
     private void Awake()
     {
@@ -36,7 +36,7 @@ public class BossShooter : MonoBehaviour
 
     private void HandleShooting()
     {
-        if (bossHealth.GetIsDead() || bossHealth.GetHealthFraction() > startFraction || bossHealth.GetHealthFraction() < stopFraction)
+        if (bossHealth.GetIsDead() || bossHealth.GetHealthFraction() > startFraction)
         {
             return;
         }

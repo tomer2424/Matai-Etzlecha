@@ -169,5 +169,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bac753d045ed4246b8bd21a4a65244f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MeatballBehaviour
-  moveSpeed: 3
+  moveSpeed: 5
   maxAliveTime: 5

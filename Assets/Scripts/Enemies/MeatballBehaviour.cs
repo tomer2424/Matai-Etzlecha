@@ -5,7 +5,7 @@ public class MeatballBehaviour : MonoBehaviour
 {
     private Rigidbody2D rb;
 
-    [SerializeField] private float moveSpeed = 3f;
+    [SerializeField] private float moveSpeed = 5f;
 
     private float timeAlive = 0f;
     [SerializeField] private float maxAliveTime = 5f;
