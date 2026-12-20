@@ -11,6 +11,9 @@ public class BossHealth : MonoBehaviour, IDamageable
 
     private bool isDead = false;
 
+    [SerializeField] private float winDelay = 1.5f;
+    private float winTimer;
+
     private HitFlash hitFlash;
     private Animator anim;
     private Collider2D col;
@@ -25,6 +28,18 @@ public class BossHealth : MonoBehaviour, IDamageable
         col = GetComponent<Collider2D>();
         hitFlash = GetComponent<HitFlash>();
 
+    }
+
+    private void Update()
+    {
+        if (winTimer > 0)
+        {
+            winTimer -= Time.deltaTime;
+            if (winTimer <= 0)
+            {
+                onBossDefeated.Invoke();
+            }
+        }
     }
 
     public void TakeDamage(float damage)
@@ -53,7 +68,7 @@ public class BossHealth : MonoBehaviour, IDamageable
         isDead = true;
         anim.SetTrigger("giveUp");
         col.enabled = false;
-        onBossDefeated.Invoke();
+        winTimer = winDelay;
     }
 
     public bool GetIsDead()

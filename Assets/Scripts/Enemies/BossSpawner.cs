@@ -6,9 +6,10 @@ public class BossSpawner : MonoBehaviour
 {
     [SerializeField] private GameObject lasagnaBoss;
     [SerializeField] private TextMeshProUGUI warningText;
+    [SerializeField] private GameObject bossBar;
     [SerializeField] private float warningDuration = 3f;
     [SerializeField] private float spawnDistance = 18f; //just outside the screen 
-    [SerializeField] private float maxDistanceFromCenter = 97f; //keeps the boss inside the walls (map is ±100)
+    [SerializeField] private float maxDistanceFromCenter = 97f; //keeps the boss inside the walls (map is +-100)
     private float timer = 0;
 
     private GameObject player;
@@ -48,6 +49,7 @@ public class BossSpawner : MonoBehaviour
         spawnPosition.z = 0;
 
         lasagnaBoss.transform.position = spawnPosition;
+        bossBar.SetActive(true);
         lasagnaBoss.SetActive(true);
 
         timer = warningDuration;
