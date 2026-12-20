@@ -401,37 +401,38 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'The Italian food has risen against the chef.
 
-    
 
-    MOVE: W A S
-    D          PAUSE: ESC
+
+    MOVE: W A S D         
+    PAUSE: ESC
 
     Your kitchen tools attack on their own.
 
-    
 
-    Hit
-    the food until it gives up. It drops a coin.
+    Hit the food until
+    it gives up. It drops a coin.
 
-    Collect coins to level up
-    and pick 1 of 3 upgrades.
+    Collect coins to level up and pick 1 of 3
+    upgrades.
 
-    
 
-    HOW TO HEAL: there are 4 food bars scattered
-    across the map
 
-    but they are far away!
+    HOW TO HEAL: there are 4 food bars scattered across the map
 
-    Stand on a bar''s rug to heal.
-    Each bar''s food runs out,
+    but
+    they are far away!
+
+    Stand on a bar''s rug to heal. Each bar''s food runs
+    out,
 
     so save them for when you really need them.
 
-    
 
-    Survive
-    15 minutes to win!'
+
+    Survive 15 minutes...
+
+    then
+    defeat the Giant Lasagna to win!'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ddda301c7f5e12d40a59f9d1f77165b3, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -458,8 +459,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 34
+  m_fontSizeBase: 34
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
