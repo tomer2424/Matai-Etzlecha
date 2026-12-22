@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Lasagna
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   enemyName: Lasagna
-  maxHealth: 3000
+  maxHealth: 5000
   moveSpeed: 2.2
   damage: 10
   xpDropped: 0

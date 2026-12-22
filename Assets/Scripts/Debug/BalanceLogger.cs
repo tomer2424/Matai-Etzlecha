@@ -5,8 +5,8 @@ using UnityEngine;
 
 // DEBUG tool for balance runs - remove before the final version (with the card line in CardSelectScreen
 // and the "used by BalanceLogger" getters).
-// Once a game minute it writes one line: time, level, health, enemies alive, weapon levels and the food
-// left on each healing island. It also writes every card that was picked, and how the run ended.
+// Once a game minute it writes one line: time, level, health, enemies alive and weapon levels.
+// It also writes every card that was picked, and how the run ended.
 // Works in the editor AND in the build. Every line also goes to a file that keeps all runs:
 //   %userprofile%\AppData\LocalLow\DefaultCompany\Pesto Manifesto\balance_log.txt
 // It finds everything by itself, so it only needs to sit on any object in the Prototype scene.
@@ -22,7 +22,6 @@ public class BalanceLogger : MonoBehaviour
     private LevelSystem levelSystem;
     private PlayerHealth playerHealth;
     private WeaponBase[] weapons;
-    private HealingStation[] healingStations;
 
     private string filePath;
     private float nextLogTime;
@@ -47,8 +46,6 @@ public class BalanceLogger : MonoBehaviour
         playerHealth = FindFirstObjectByType<PlayerHealth>();
         // the pan and the pot start turned off, so include inactive objects
         weapons = FindObjectsByType<WeaponBase>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-        healingStations = FindObjectsByType<HealingStation>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-        Array.Sort(healingStations, (a, b) => string.Compare(a.name, b.name));
 
         nextLogTime = logEverySeconds;
         playerHealth.onDeath.AddListener(OnRunEnded);
@@ -109,12 +106,6 @@ public class BalanceLogger : MonoBehaviour
         {
             string level = weapon.IsOwned() ? weapon.GetLevel().ToString() : "-";
             line.Append($" {weapon.name} {level},");
-        }
-
-        line.Append(" | Island food:");
-        foreach (HealingStation station in healingStations)
-        {
-            line.Append($" {Mathf.CeilToInt(station.GetFoodLeft())}");
         }
 
         line.Append(ending);
