@@ -151,6 +151,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba80f913b18eec64991599ea8d886aba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Crate
+  crateBreakClip: {fileID: 8300000, guid: cc0c7972b11857c4485900b0e22dc639, type: 3}
   crateSprite: {fileID: 21300000, guid: a1cc684db30a4b408746d4f03a1816fc, type: 3}
   brokenCrateSprite: {fileID: 21300000, guid: 70db38021d1d4525b29585d5c86cbe0b, type: 3}
   brokenDuration: 0.3

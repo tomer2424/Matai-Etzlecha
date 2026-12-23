@@ -10,6 +10,7 @@ public class UpgradeOption
 
     [SerializeField] private string title;
     [SerializeField] private string description;
+    [SerializeField] private Sprite icon;
     [SerializeField] private UnityEvent onChosen;
 
     [SerializeField] private int maxCardLevel = 5;
@@ -24,6 +25,7 @@ public class UpgradeOption
 
     public string Title => title;
     public string Description => description;
+    public Sprite Icon => icon;
 
     public void Apply()
     {

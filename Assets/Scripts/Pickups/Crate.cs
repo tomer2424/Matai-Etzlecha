@@ -5,6 +5,7 @@ public class Crate : MonoBehaviour, IDamageable
     private SpriteRenderer sr;
     private Collider2D col;
 
+    [SerializeField] AudioClip crateBreakClip;
     [SerializeField] private Sprite crateSprite;
     [SerializeField] private Sprite brokenCrateSprite;
     [SerializeField] float brokenDuration = 0.3f;
@@ -33,6 +34,7 @@ public class Crate : MonoBehaviour, IDamageable
         {
             isBroken = true;
             sr.sprite = brokenCrateSprite;
+            SoundManager.instance.PlaySound(crateBreakClip);
 
             Vector3 dropOffset = Vector3.up * 0.5f;
             float chance = Random.value;
@@ -47,8 +49,6 @@ public class Crate : MonoBehaviour, IDamageable
             
             col.enabled = false;
             timer = brokenDuration;
-
-            
         }
     }
 

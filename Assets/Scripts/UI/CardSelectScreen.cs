@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class CardSelectScreen : MonoBehaviour
 {
@@ -13,6 +15,7 @@ public class CardSelectScreen : MonoBehaviour
     private UpgradeOption[] upgradesRolled = new UpgradeOption[3];
 
     [SerializeField] private TextMeshProUGUI[] cardsText;
+    [SerializeField] private Image[] cardsIcons;
     [SerializeField] private GameObject[] cards;
 
     [SerializeField] private UpgradeOption backUpCard; // in case all of the other cards are taken 
@@ -57,6 +60,7 @@ public class CardSelectScreen : MonoBehaviour
             {
                 cards[i].SetActive(true);
                 cardsText[i].text = upgradesRolled[i].Title + "\n" + "\n" + upgradesRolled[i].Description;
+                cardsIcons[i].sprite = upgradesRolled[i].Icon;
             }
             else
             {
