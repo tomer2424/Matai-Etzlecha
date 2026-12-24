@@ -24,7 +24,7 @@ public class EnemyHealth : MonoBehaviour, IDamageable
     private float hitLineChance;
     private FloatingTextManager floatingTextManager;
 
-    [SerializeField] private float giveUpDuration = 0.2f;
+    [SerializeField] private float giveUpDuration = 0.4f;
     private float timer;
 
     private int xpDropped;

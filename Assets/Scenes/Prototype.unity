@@ -4212,7 +4212,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   panPrefab: {fileID: 7080258978704214536, guid: 91aa600ad40b7114bb8d8ba2428a4bb0, type: 3}
-  panHitRadius: 0.4
+  panHitRadius: 0.55
 --- !u!61 &846589540
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -7123,7 +7123,8 @@ MonoBehaviour:
   spillClip: {fileID: 8300000, guid: 0ef056c12a253044ca32f7ba2112839c, type: 3}
   range: 6
   splashPrefab: {fileID: 2816778243313332142, guid: 64cea560961b20c4990d703b959f2d6b, type: 3}
-  splashShowTime: 0.4
+  potPourPrefab: {fileID: 2339137001225527806, guid: 3748bd51623fb60e4f3776678c49aba5, type: 3}
+  splashShowTime: 0.6
 --- !u!1 &1571408688
 GameObject:
   m_ObjectHideFlags: 0

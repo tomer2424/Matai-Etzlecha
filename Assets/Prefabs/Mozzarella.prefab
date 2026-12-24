@@ -177,6 +177,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyMovement
   enemyData: {fileID: 11400000, guid: c6d0be14f93040d8a589d50800bb7118, type: 2}
   despawnDistance: 40
+  flipDeadZone: 0.2
 --- !u!114 &-8845976977013345810
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -191,7 +192,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyInsistence
   enemyHitClip: {fileID: 8300000, guid: 2fbbcedb037407b41a5731ad982bdf83, type: 3}
   enemyData: {fileID: 11400000, guid: c6d0be14f93040d8a589d50800bb7118, type: 2}
-  giveUpDuration: 0.2
+  giveUpDuration: 0.4
 --- !u!114 &-6323873083725105428
 MonoBehaviour:
   m_ObjectHideFlags: 0
