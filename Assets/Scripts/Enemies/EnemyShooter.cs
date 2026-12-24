@@ -53,7 +53,7 @@ public class EnemyShooter : MonoBehaviour
     private void Fire()
     {
         SoundManager.instance.PlaySound(shootClip);
-        meatballSpawner.SpawnMeatball(transform.position + Vector3.up * 0.9f, playerRB.position - rb.position, meatballDamage);
+        meatballSpawner.SpawnMeatball(transform.position + Vector3.up * 0.7f, playerRB.position - rb.position, meatballDamage);
     }
 
     private void OnEnable()

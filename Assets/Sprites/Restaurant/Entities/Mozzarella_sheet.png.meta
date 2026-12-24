@@ -5,6 +5,27 @@ TextureImporter:
   - first:
       213: -3017428768263032212
     second: Mozzarella_sheet_0
+  - first:
+      213: 1403343454
+    second: Mozzarella_sheet_1
+  - first:
+      213: 3389025929680071421
+    second: Mozzarella_sheet_2
+  - first:
+      213: 2797719579955221703
+    second: Mozzarella_sheet_3
+  - first:
+      213: -1872140728
+    second: Mozzarella_sheet_4
+  - first:
+      213: 2363436369320187721
+    second: Mozzarella_sheet_5
+  - first:
+      213: 4075832414549770577
+    second: Mozzarella_sheet_6
+  - first:
+      213: -744611890
+    second: Mozzarella_sheet_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -105,10 +126,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 116
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0238095}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -125,12 +146,12 @@ TextureImporter:
       name: Mozzarella_sheet_1
       rect:
         serializedVersion: 2
-        x: 16
+        x: 116
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 116
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0238095}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -147,12 +168,56 @@ TextureImporter:
       name: Mozzarella_sheet_2
       rect:
         serializedVersion: 2
-        x: 32
+        x: 232
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 116
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867c37d7a6d769bcb77c0e68a9107414
+      internalID: 3389025929680071421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mozzarella_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 116
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e0755440281fc1a610c03bce552edd
+      internalID: 2797719579955221703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mozzarella_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 0
+        width: 116
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0238095}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -166,15 +231,59 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Mozzarella_sheet_3
+      name: Mozzarella_sheet_5
       rect:
         serializedVersion: 2
-        x: 48
+        x: 580
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 116
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d94716ab3b8b3ca0285005aec8f9f6
+      internalID: 2363436369320187721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mozzarella_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 0
+        width: 116
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0238095}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954c30301775d60df61928a647c7a613
+      internalID: 4075832414549770577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mozzarella_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 0
+        width: 116
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0238095}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,12 +310,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":24.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":116.0,"y":84.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.02381},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Mozzarella_sheet_0: -3017428768263032212
       Mozzarella_sheet_1: 1403343454
-      Mozzarella_sheet_2: -1872140728
-      Mozzarella_sheet_3: -744611890
+      Mozzarella_sheet_2: 3389025929680071421
+      Mozzarella_sheet_3: 2797719579955221703
+      Mozzarella_sheet_4: -1872140728
+      Mozzarella_sheet_5: 2363436369320187721
+      Mozzarella_sheet_6: 4075832414549770577
+      Mozzarella_sheet_7: -744611890
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

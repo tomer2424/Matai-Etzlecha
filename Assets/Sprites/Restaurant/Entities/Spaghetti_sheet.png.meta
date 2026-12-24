@@ -5,6 +5,36 @@ TextureImporter:
   - first:
       213: 1959108451860183915
     second: Spaghetti_sheet_0
+  - first:
+      213: 4055674053939767438
+    second: Spaghetti_sheet_1
+  - first:
+      213: 1502350028120542733
+    second: Spaghetti_sheet_2
+  - first:
+      213: 3654740416844780737
+    second: Spaghetti_sheet_3
+  - first:
+      213: 380805473
+    second: Spaghetti_sheet_4
+  - first:
+      213: 3309743621751869196
+    second: Spaghetti_sheet_5
+  - first:
+      213: 4396252131354150161
+    second: Spaghetti_sheet_6
+  - first:
+      213: -742064763
+    second: Spaghetti_sheet_7
+  - first:
+      213: 4467907670572828924
+    second: Spaghetti_sheet_8
+  - first:
+      213: 3707456222116115897
+    second: Spaghetti_sheet_9
+  - first:
+      213: -1217245364
+    second: Spaghetti_sheet_10
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +81,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -105,10 +135,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -125,12 +155,78 @@ TextureImporter:
       name: Spaghetti_sheet_1
       rect:
         serializedVersion: 2
-        x: 16
+        x: 108
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791e8e730ede4bc9653bfa1cc016de4d
+      internalID: 4055674053939767438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spaghetti_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 0
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd62bffa7acbc473d39d2f4b13d26676
+      internalID: 1502350028120542733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spaghetti_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 0
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee9e3d50371364026f622d6f50c16dd
+      internalID: 3654740416844780737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spaghetti_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -144,15 +240,59 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Spaghetti_sheet_2
+      name: Spaghetti_sheet_5
       rect:
         serializedVersion: 2
-        x: 32
+        x: 540
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ab64c15eba3b3c090c4add518c2943
+      internalID: 3309743621751869196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spaghetti_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 0
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7cc7a6210ca24829a0b4cfd1670708
+      internalID: 4396252131354150161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spaghetti_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 0
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -166,15 +306,59 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Spaghetti_sheet_3
+      name: Spaghetti_sheet_8
       rect:
         serializedVersion: 2
-        x: 48
+        x: 864
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f47d60bee6b5e1ee3525acab681f458
+      internalID: 4467907670572828924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spaghetti_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 0
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629fdfa7f4e8c2caba1a918afb8363fe
+      internalID: 3707456222116115897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spaghetti_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 108
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0217391}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,12 +385,19 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":24.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":108.0,"y":92.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.021739},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Spaghetti_sheet_0: 1959108451860183915
-      Spaghetti_sheet_1: 380805473
-      Spaghetti_sheet_2: -742064763
-      Spaghetti_sheet_3: -1217245364
+      Spaghetti_sheet_1: 4055674053939767438
+      Spaghetti_sheet_10: -1217245364
+      Spaghetti_sheet_2: 1502350028120542733
+      Spaghetti_sheet_3: 3654740416844780737
+      Spaghetti_sheet_4: 380805473
+      Spaghetti_sheet_5: 3309743621751869196
+      Spaghetti_sheet_6: 4396252131354150161
+      Spaghetti_sheet_7: -742064763
+      Spaghetti_sheet_8: 4467907670572828924
+      Spaghetti_sheet_9: 3707456222116115897
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
