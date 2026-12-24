@@ -9,8 +9,23 @@ TextureImporter:
       213: -206681627188042198
     second: Pizza_pepperoni_sheet_1
   - first:
-      213: 140881340703079297
+      213: 1355986921462067198
     second: Pizza_pepperoni_sheet_2
+  - first:
+      213: 398190694105536799
+    second: Pizza_pepperoni_sheet_3
+  - first:
+      213: 140881340703079297
+    second: Pizza_pepperoni_sheet_4
+  - first:
+      213: 4180118359457770734
+    second: Pizza_pepperoni_sheet_5
+  - first:
+      213: 416315865599971750
+    second: Pizza_pepperoni_sheet_6
+  - first:
+      213: -1487131299
+    second: Pizza_pepperoni_sheet_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -57,7 +72,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 16
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -111,10 +126,10 @@ TextureImporter:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 92
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0277778}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -131,12 +146,12 @@ TextureImporter:
       name: Pizza_pepperoni_sheet_1
       rect:
         serializedVersion: 2
-        x: 16
+        x: 92
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 92
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0277778}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -153,12 +168,56 @@ TextureImporter:
       name: Pizza_pepperoni_sheet_2
       rect:
         serializedVersion: 2
-        x: 32
+        x: 184
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 92
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21079eb81416962970041f13170dd969
+      internalID: 1355986921462067198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza_pepperoni_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 0
+        width: 92
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f248cca442978ff1a2191a5fb62ba0
+      internalID: 398190694105536799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza_pepperoni_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 92
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0277778}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -172,15 +231,59 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Pizza_pepperoni_sheet_3
+      name: Pizza_pepperoni_sheet_5
       rect:
         serializedVersion: 2
-        x: 48
+        x: 460
         y: 0
-        width: 16
-        height: 24
-      alignment: 7
-      pivot: {x: 0.5, y: 0}
+        width: 92
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23949116ac7406730a470ac2c08adcf1
+      internalID: 4180118359457770734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza_pepperoni_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 0
+        width: 92
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0277778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e991b2201e46a4c4bdd007bff8a5b6
+      internalID: 416315865599971750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pizza_pepperoni_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 0
+        width: 92
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0277778}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -207,12 +310,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":24.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":92.0,"y":72.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.027778},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       Pizza_pepperoni_sheet_0: 7133616932000188121
       Pizza_pepperoni_sheet_1: -206681627188042198
-      Pizza_pepperoni_sheet_2: 140881340703079297
-      Pizza_pepperoni_sheet_3: -1487131299
+      Pizza_pepperoni_sheet_2: 1355986921462067198
+      Pizza_pepperoni_sheet_3: 398190694105536799
+      Pizza_pepperoni_sheet_4: 140881340703079297
+      Pizza_pepperoni_sheet_5: 4180118359457770734
+      Pizza_pepperoni_sheet_6: 416315865599971750
+      Pizza_pepperoni_sheet_7: -1487131299
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

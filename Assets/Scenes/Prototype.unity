@@ -362,7 +362,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FloatingTextManager
   floatingTextPrefab: {fileID: -1832893647357524848, guid: 7af2c0cd15d4f3348bb58f00f71a562d, type: 3}
-  textSpawnOffset: 0.8
+  textSpawnOffset: 2
 --- !u!4 &159326661
 Transform:
   m_ObjectHideFlags: 0
@@ -922,8 +922,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.020076096, y: 0.38349915}
-  m_Size: {x: 0.4274876, y: 0.7669983}
+  m_Offset: {x: 0, y: 0.5288384}
+  m_Size: {x: 0.8554677, y: 1.0576768}
   m_Direction: 0
 --- !u!114 &263864206
 MonoBehaviour:
@@ -1017,8 +1017,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HealEffect
   healPlusPrefab: {fileID: 6194027453318822719, guid: 766a77d558b14080b03eb1d843c67c43, type: 3}
   spawnInterval: 0.25
-  spawnOffsetX: 0.4
-  spawnHeight: 0.8
+  spawnOffsetX: 0.7
+  spawnHeight: 1.6
 --- !u!61 &263895737
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2779,9 +2779,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
   m_ComponentVersion: 1
-  m_AssetsPPU: 16
-  m_RefResolutionX: 480
-  m_RefResolutionY: 270
+  m_AssetsPPU: 32
+  m_RefResolutionX: 960
+  m_RefResolutionY: 540
   m_CropFrame: 0
   m_GridSnapping: 0
   m_FilterMode: 0
@@ -4122,7 +4122,7 @@ Transform:
   m_GameObject: {fileID: 807985684}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.5, z: 0}
+  m_LocalPosition: {x: 0, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4189,7 +4189,7 @@ Transform:
   m_GameObject: {fileID: 831779744}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.6, z: 0}
+  m_LocalPosition: {x: 0, y: 1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

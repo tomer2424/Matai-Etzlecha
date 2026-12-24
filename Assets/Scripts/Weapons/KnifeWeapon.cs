@@ -113,7 +113,7 @@ public class KnifeWeapon : WeaponBase
     // Takes a knife from the pool and throws it from the weapon's position toward the target enemy
     private void Fire(Collider2D enemyTarget)
     {
-        Vector2 direction = enemyTarget.transform.position - transform.position;
+        Vector2 direction = enemyTarget.bounds.center - transform.position;
         BulletBehaviour knife = knifeWeaponPool.Get();
         SoundManager.instance.PlaySound(throwClip);
         knife.LaunchBullet(direction, transform.position, damage * playerStats.GetDamageMultiplier());
