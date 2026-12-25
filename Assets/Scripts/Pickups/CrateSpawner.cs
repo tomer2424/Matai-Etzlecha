@@ -10,7 +10,7 @@ public class CrateSpawner : MonoBehaviour
 
     private List<Crate> crates = new List<Crate>();
 
-    private float spawnMargin = 0.5f; // makes the crate spawn just outside of the camera view
+    private float spawnMargin = 1.5f; // makes the crate spawn just outside of the camera view
     private float prefabZoneRadius = 1f;
     [SerializeField] private Camera mainCam;
 
